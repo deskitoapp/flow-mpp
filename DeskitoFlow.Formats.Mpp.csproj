@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Lettore .mpp (MPP14) in C# puro, sola lettura.
+    Opera derivata di MPXJ (https://github.com/joniles/mpxj) tramite i porting
+    mpxrust / zaf-mpp / mppgo: distribuita con licenza LGPL-2.1-or-later.
+    Resta una DLL separata e sostituibile; NON deve dipendere da DeskitoFlow.Core.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DeskitoFlow.Formats.Mpp</RootNamespace>
+    <PackageLicenseExpression>LGPL-2.1-or-later</PackageLicenseExpression>
+    <IsTrimmable>true</IsTrimmable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="DeskitoFlow.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenMcdf" Version="3.4.0" />
+  </ItemGroup>
+
+</Project>
